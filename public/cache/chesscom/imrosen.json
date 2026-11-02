@@ -1,7 +1,7 @@
 {
-  "cache_updated_at": 1756861637968,
-  "games_analyzed": 17069,
-  "moves_analyzed": 1510069,
+  "cache_updated_at": 1793649753699,
+  "games_analyzed": 20043,
+  "moves_analyzed": 1814943,
   "trophies": {
     "connectDiagonally:5": {
       "243516893": {
@@ -355,6 +355,62 @@
           "title": "NM"
         },
         "link": "https://www.chess.com/analysis/game/live/125635728849?tab=analysis&flip=false&move=022"
+      },
+      "184827014446": {
+        "date": "2026-10-04",
+        "opponent": {
+          "username": "lz31415",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/184827014446?tab=analysis&flip=true&move=043"
+      },
+      "183990960640": {
+        "date": "2026-09-18",
+        "opponent": {
+          "username": "levqcq",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/183990960640?tab=analysis&flip=true&move=033"
+      },
+      "174157821064": {
+        "date": "2026-09-08",
+        "opponent": {
+          "username": "RobertoJBM",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/174157821064?tab=analysis&flip=false&move=060"
+      },
+      "165476927304": {
+        "date": "2026-03-03",
+        "opponent": {
+          "username": "MFFacundo",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/165476927304?tab=analysis&flip=true&move=053"
+      },
+      "165851411431": {
+        "date": "2026-02-19",
+        "opponent": {
+          "username": "Road2GM3000",
+          "title": "NM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/165851411431?tab=analysis&flip=false&move=026"
+      },
+      "148411469544": {
+        "date": "2026-01-24",
+        "opponent": {
+          "username": "icecreamiscream",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/148411469544?tab=analysis&flip=true&move=031"
+      },
+      "143609209248": {
+        "date": "2025-09-27",
+        "opponent": {
+          "username": "Maddcold",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/143609209248?tab=analysis&flip=false&move=080"
       }
     },
     "pawnCube": {
@@ -437,6 +493,14 @@
           "title": "CM"
         },
         "link": "https://www.chess.com/analysis/game/live/134198943945?tab=analysis&flip=false&move=044"
+      },
+      "166505923244": {
+        "date": "2026-03-27",
+        "opponent": {
+          "username": "mathnerd55",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/166505923244?tab=analysis&flip=true&move=025"
       }
     },
     "pawnCheckmate": {
@@ -927,6 +991,94 @@
           "title": ""
         },
         "link": "https://www.chess.com/analysis/game/live/130144173209?tab=analysis&flip=true&move=061"
+      },
+      "185217511223": {
+        "date": "2026-10-02",
+        "opponent": {
+          "username": "ContrVersia",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/185217511223?tab=analysis&flip=false&move=0100"
+      },
+      "183805710491": {
+        "date": "2026-09-15",
+        "opponent": {
+          "username": "KZ_Champ_GM",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/183805710491?tab=analysis&flip=false&move=078"
+      },
+      "176111956169": {
+        "date": "2026-06-18",
+        "opponent": {
+          "username": "Impressive2026",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/176111956169?tab=analysis&flip=false&move=094"
+      },
+      "169391928052": {
+        "date": "2026-05-29",
+        "opponent": {
+          "username": "arivedal",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/169391928052?tab=analysis&flip=true&move=067"
+      },
+      "168723072152": {
+        "date": "2026-05-15",
+        "opponent": {
+          "username": "norte04",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/168723072152?tab=analysis&flip=true&move=057"
+      },
+      "168722906334": {
+        "date": "2026-05-15",
+        "opponent": {
+          "username": "AGM_Gavin_Ong",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/168722906334?tab=analysis&flip=true&move=0111"
+      },
+      "167093158764": {
+        "date": "2026-04-09",
+        "opponent": {
+          "username": "DavidLana1987",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/167093158764?tab=analysis&flip=true&move=083"
+      },
+      "167685014657": {
+        "date": "2026-03-13",
+        "opponent": {
+          "username": "dey2580",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/167685014657?tab=analysis&flip=true&move=0115"
+      },
+      "167647812515": {
+        "date": "2026-03-12",
+        "opponent": {
+          "username": "MatthewG-p4p",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/167647812515?tab=analysis&flip=true&move=089"
+      },
+      "148360396172": {
+        "date": "2026-01-22",
+        "opponent": {
+          "username": "KilicNurullah56",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/148360396172?tab=analysis&flip=false&move=090"
+      },
+      "143211318034": {
+        "date": "2025-09-17",
+        "opponent": {
+          "username": "MetallChessBullet",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/143211318034?tab=analysis&flip=true&move=079"
       }
     },
     "stalemateTricks": {
@@ -2057,6 +2209,206 @@
           "title": ""
         },
         "link": "https://www.chess.com/analysis/game/live/125734706815?tab=analysis&flip=false&move=0129"
+      },
+      "185345127992": {
+        "date": "2026-10-15",
+        "opponent": {
+          "username": "HSH1987",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/185345127992?tab=analysis&flip=true&move=0150"
+      },
+      "185788589523": {
+        "date": "2026-10-08",
+        "opponent": {
+          "username": "AshotParvanyan",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/185788589523?tab=analysis&flip=true&move=0138"
+      },
+      "184827567560": {
+        "date": "2026-10-04",
+        "opponent": {
+          "username": "CrushingKings",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/184827567560?tab=analysis&flip=true&move=0114"
+      },
+      "174303776124": {
+        "date": "2026-09-11",
+        "opponent": {
+          "username": "laijfer",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/174303776124?tab=analysis&flip=true&move=092"
+      },
+      "174300851086": {
+        "date": "2026-09-11",
+        "opponent": {
+          "username": "JohnDanielBryantIII",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/174300851086?tab=analysis&flip=true&move=0114"
+      },
+      "174156748112": {
+        "date": "2026-09-08",
+        "opponent": {
+          "username": "Forgetmenow2k6",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/174156748112?tab=analysis&flip=true&move=0144"
+      },
+      "177943671429": {
+        "date": "2026-07-09",
+        "opponent": {
+          "username": "FabianoCaruana",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/177943671429?tab=analysis&flip=true&move=088"
+      },
+      "170471356578": {
+        "date": "2026-06-20",
+        "opponent": {
+          "username": "Caio_Buys",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/170471356578?tab=analysis&flip=true&move=0150"
+      },
+      "170393192388": {
+        "date": "2026-06-18",
+        "opponent": {
+          "username": "Zorbos",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/170393192388?tab=analysis&flip=false&move=077"
+      },
+      "170392323138": {
+        "date": "2026-06-18",
+        "opponent": {
+          "username": "vlad10898",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/170392323138?tab=analysis&flip=true&move=0138"
+      },
+      "174294551277": {
+        "date": "2026-05-28",
+        "opponent": {
+          "username": "futurechamp1907",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/174294551277?tab=analysis&flip=true&move=0150"
+      },
+      "173689975055": {
+        "date": "2026-05-21",
+        "opponent": {
+          "username": "MaxiDag30",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/173689975055?tab=analysis&flip=true&move=0152"
+      },
+      "173124652027": {
+        "date": "2026-05-15",
+        "opponent": {
+          "username": "rollercoaster29",
+          "title": "WIM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/173124652027?tab=analysis&flip=false&move=0137"
+      },
+      "168717295208": {
+        "date": "2026-05-14",
+        "opponent": {
+          "username": "korkmaz16",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/168717295208?tab=analysis&flip=false&move=0125"
+      },
+      "168068185146": {
+        "date": "2026-05-01",
+        "opponent": {
+          "username": "Binary010",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/168068185146?tab=analysis&flip=true&move=0166"
+      },
+      "171102028215": {
+        "date": "2026-04-21",
+        "opponent": {
+          "username": "Rile-Man",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/171102028215?tab=analysis&flip=true&move=0118"
+      },
+      "170665246549": {
+        "date": "2026-04-16",
+        "opponent": {
+          "username": "GMShoti",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/170665246549?tab=analysis&flip=false&move=0147"
+      },
+      "165698156882": {
+        "date": "2026-03-09",
+        "opponent": {
+          "username": "davidcrafter67",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/165698156882?tab=analysis&flip=true&move=0120"
+      },
+      "148154851954": {
+        "date": "2026-01-18",
+        "opponent": {
+          "username": "letsgoband",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/148154851954?tab=analysis&flip=true&move=0140"
+      },
+      "148026535392": {
+        "date": "2026-01-15",
+        "opponent": {
+          "username": "somber2026",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/148026535392?tab=analysis&flip=false&move=0147"
+      },
+      "147755520522": {
+        "date": "2026-01-08",
+        "opponent": {
+          "username": "positionalvillain",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/147755520522?tab=analysis&flip=true&move=0134"
+      },
+      "157989449721": {
+        "date": "2025-11-20",
+        "opponent": {
+          "username": "RebelJohnny",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/157989449721?tab=analysis&flip=true&move=0148"
+      },
+      "143930055372": {
+        "date": "2025-10-05",
+        "opponent": {
+          "username": "ramazendeladze1",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/143930055372?tab=analysis&flip=true&move=0100"
+      },
+      "143598961336": {
+        "date": "2025-09-26",
+        "opponent": {
+          "username": "Aborigen_came",
+          "title": "NM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/143598961336?tab=analysis&flip=true&move=0138"
+      },
+      "143295867692": {
+        "date": "2025-09-19",
+        "opponent": {
+          "username": "Maghrebiner",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/143295867692?tab=analysis&flip=false&move=087"
       }
     },
     "rosenTrap": {
@@ -2307,6 +2659,102 @@
           "title": "FM"
         },
         "link": "https://www.chess.com/analysis/game/live/137761181490?tab=analysis&flip=false&move=0105"
+      },
+      "185345127992": {
+        "date": "2026-10-15",
+        "opponent": {
+          "username": "HSH1987",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/185345127992?tab=analysis&flip=true&move=0150"
+      },
+      "174156748112": {
+        "date": "2026-09-08",
+        "opponent": {
+          "username": "Forgetmenow2k6",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/174156748112?tab=analysis&flip=true&move=0144"
+      },
+      "177943671429": {
+        "date": "2026-07-09",
+        "opponent": {
+          "username": "FabianoCaruana",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/177943671429?tab=analysis&flip=true&move=088"
+      },
+      "170471356578": {
+        "date": "2026-06-20",
+        "opponent": {
+          "username": "Caio_Buys",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/170471356578?tab=analysis&flip=true&move=0150"
+      },
+      "170392323138": {
+        "date": "2026-06-18",
+        "opponent": {
+          "username": "vlad10898",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/170392323138?tab=analysis&flip=true&move=0138"
+      },
+      "173689975055": {
+        "date": "2026-05-21",
+        "opponent": {
+          "username": "MaxiDag30",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/173689975055?tab=analysis&flip=true&move=0152"
+      },
+      "165698156882": {
+        "date": "2026-03-09",
+        "opponent": {
+          "username": "davidcrafter67",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/165698156882?tab=analysis&flip=true&move=0120"
+      },
+      "148154851954": {
+        "date": "2026-01-18",
+        "opponent": {
+          "username": "letsgoband",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/148154851954?tab=analysis&flip=true&move=0140"
+      },
+      "148026535392": {
+        "date": "2026-01-15",
+        "opponent": {
+          "username": "somber2026",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/148026535392?tab=analysis&flip=false&move=0147"
+      },
+      "147755520522": {
+        "date": "2026-01-08",
+        "opponent": {
+          "username": "positionalvillain",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/147755520522?tab=analysis&flip=true&move=0134"
+      },
+      "143930055372": {
+        "date": "2025-10-05",
+        "opponent": {
+          "username": "ramazendeladze1",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/143930055372?tab=analysis&flip=true&move=0100"
+      },
+      "143295867692": {
+        "date": "2025-09-19",
+        "opponent": {
+          "username": "Maghrebiner",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/143295867692?tab=analysis&flip=false&move=087"
       }
     },
     "pawnDiamond": {
@@ -2669,6 +3117,46 @@
           "title": "FM"
         },
         "link": "https://www.chess.com/analysis/game/live/131070001045?tab=analysis&flip=false&move=070"
+      },
+      "174432823250": {
+        "date": "2026-09-13",
+        "opponent": {
+          "username": "Iudina-Veronika",
+          "title": "WFM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/174432823250?tab=analysis&flip=true&move=041"
+      },
+      "180968872027": {
+        "date": "2026-08-13",
+        "opponent": {
+          "username": "Lady_Nika",
+          "title": "WFM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/180968872027?tab=analysis&flip=false&move=048"
+      },
+      "171766969554": {
+        "date": "2026-07-19",
+        "opponent": {
+          "username": "chessmaster0108",
+          "title": "NM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/171766969554?tab=analysis&flip=false&move=0152"
+      },
+      "148027647848": {
+        "date": "2026-01-15",
+        "opponent": {
+          "username": "nomyas41",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/148027647848?tab=analysis&flip=false&move=034"
+      },
+      "146612477222": {
+        "date": "2025-12-12",
+        "opponent": {
+          "username": "Budnikov_Oleg",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/146612477222?tab=analysis&flip=false&move=032"
       }
     },
     "ohNoMyQueen": {
@@ -2911,6 +3399,78 @@
           "title": "IM"
         },
         "link": "https://www.chess.com/analysis/game/live/148119803575?tab=analysis&flip=true&move=059"
+      },
+      "184738824498": {
+        "date": "2026-10-03",
+        "opponent": {
+          "username": "GasconJR",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/184738824498?tab=analysis&flip=false&move=046"
+      },
+      "184615110971": {
+        "date": "2026-09-25",
+        "opponent": {
+          "username": "Icaro_83",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/184615110971?tab=analysis&flip=false&move=070"
+      },
+      "184597711209": {
+        "date": "2026-09-24",
+        "opponent": {
+          "username": "ccccvhhhj",
+          "title": "WFM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/184597711209?tab=analysis&flip=true&move=047"
+      },
+      "184597111339": {
+        "date": "2026-09-24",
+        "opponent": {
+          "username": "BerkGambit",
+          "title": "CM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/184597111339?tab=analysis&flip=false&move=056"
+      },
+      "174433127794": {
+        "date": "2026-09-13",
+        "opponent": {
+          "username": "Megagigahiper3345",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/174433127794?tab=analysis&flip=false&move=052"
+      },
+      "167328208134": {
+        "date": "2026-04-15",
+        "opponent": {
+          "username": "firegus16",
+          "title": "NM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/167328208134?tab=analysis&flip=false&move=076"
+      },
+      "163412223363": {
+        "date": "2026-01-22",
+        "opponent": {
+          "username": "Nobodyjeroen",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/163412223363?tab=analysis&flip=true&move=049"
+      },
+      "146570994288": {
+        "date": "2025-12-11",
+        "opponent": {
+          "username": "JohnWick2011",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/146570994288?tab=analysis&flip=false&move=044"
+      },
+      "153649005585": {
+        "date": "2025-10-01",
+        "opponent": {
+          "username": "PommeChef",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/153649005585?tab=analysis&flip=false&move=050"
       }
     },
     "royalFamilyFork": {
@@ -2937,6 +3497,14 @@
           "title": "WFM"
         },
         "link": "https://www.chess.com/analysis/game/live/5460813562?tab=analysis&flip=false&move=050"
+      },
+      "170176490386": {
+        "date": "2026-06-14",
+        "opponent": {
+          "username": "reshaping_13",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/170176490386?tab=analysis&flip=true&move=051"
       }
     },
     "noCapturesBeforeMoveNumber": {
@@ -2995,6 +3563,22 @@
           "title": "GM"
         },
         "link": "https://www.chess.com/analysis/game/live/50090373703?tab=analysis&flip=false&move=059"
+      },
+      "169286441003": {
+        "date": "2026-03-31",
+        "opponent": {
+          "username": "LevKotelva",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/169286441003?tab=analysis&flip=true&move=057"
+      },
+      "161600225171": {
+        "date": "2026-01-01",
+        "opponent": {
+          "username": "mbojan",
+          "title": "GM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/161600225171?tab=analysis&flip=false&move=088"
       }
     },
     "connectDiagonally:6": {
@@ -3253,6 +3837,14 @@
           "title": "NM"
         },
         "link": "https://www.chess.com/analysis/game/live/141811271564?tab=analysis&flip=false&move=0100"
+      },
+      "167647812515": {
+        "date": "2026-03-12",
+        "opponent": {
+          "username": "MatthewG-p4p",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/167647812515?tab=analysis&flip=true&move=089"
       }
     },
     "enPassantCheckmate": {
@@ -3323,6 +3915,14 @@
           "title": "IM"
         },
         "link": "https://www.chess.com/analysis/game/live/47452843067?tab=analysis&flip=true&move=029"
+      },
+      "146570994288": {
+        "date": "2025-12-11",
+        "opponent": {
+          "username": "JohnWick2011",
+          "title": ""
+        },
+        "link": "https://www.chess.com/analysis/game/live/146570994288?tab=analysis&flip=false&move=046"
       }
     },
     "blockCheckWithCheckmate": {
@@ -3351,6 +3951,14 @@
           "title": "IM"
         },
         "link": "https://www.chess.com/analysis/game/live/47332900095?tab=analysis&flip=true&move=0197"
+      },
+      "185037322424": {
+        "date": "2026-10-09",
+        "opponent": {
+          "username": "DrDreBeats",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/185037322424?tab=analysis&flip=true&move=0169"
       }
     },
     "adoptionMatch:10": {
@@ -3657,6 +4265,14 @@
           "title": ""
         },
         "link": "https://www.chess.com/analysis/game/live/138592032484?tab=analysis&flip=false&move=0130"
+      },
+      "162844023945": {
+        "date": "2026-01-16",
+        "opponent": {
+          "username": "kulik2007",
+          "title": "NM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/162844023945?tab=analysis&flip=true&move=093"
       }
     },
     "checkmateWithTenthSecondLeft": {
@@ -3667,6 +4283,44 @@
           "title": "NM"
         },
         "link": "https://www.chess.com/analysis/game/live/123075989960?tab=analysis&flip=false&move=0156"
+      },
+      "165698281082": {
+        "date": "2026-03-09",
+        "opponent": {
+          "username": "FMRojas",
+          "title": "FM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/165698281082?tab=analysis&flip=false&move=0144"
+      }
+    },
+    "twoKnightMate": {
+      "185807189737": {
+        "date": "2026-10-08",
+        "opponent": {
+          "username": "karinachess1",
+          "title": "IM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/185807189737?tab=analysis&flip=true&move=0171"
+      }
+    },
+    "castleAfterMove40": {
+      "162844023945": {
+        "date": "2026-01-16",
+        "opponent": {
+          "username": "kulik2007",
+          "title": "NM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/162844023945?tab=analysis&flip=true&move=093"
+      }
+    },
+    "castleQueensideWithCheckmate": {
+      "162844023945": {
+        "date": "2026-01-16",
+        "opponent": {
+          "username": "kulik2007",
+          "title": "NM"
+        },
+        "link": "https://www.chess.com/analysis/game/live/162844023945?tab=analysis&flip=true&move=093"
       }
     }
   }

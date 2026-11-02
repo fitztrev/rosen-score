@@ -1,7 +1,7 @@
 {
-  "cache_updated_at": 1756861570387,
-  "games_analyzed": 39815,
-  "moves_analyzed": 3168495,
+  "cache_updated_at": 1793649663376,
+  "games_analyzed": 40791,
+  "moves_analyzed": 3247238,
   "trophies": {
     "pawnCheckmate": {
       "sR0PUkvY": {
@@ -2107,6 +2107,102 @@
           "title": ""
         },
         "link": "https://lichess.org/65SPRvxt#85"
+      },
+      "l2iiK67l": {
+        "date": "2026-09-19",
+        "opponent": {
+          "username": "Nestor1981",
+          "title": ""
+        },
+        "link": "https://lichess.org/l2iiK67l/black#76"
+      },
+      "NnvhgA47": {
+        "date": "2026-08-01",
+        "opponent": {
+          "username": "radaplays",
+          "title": ""
+        },
+        "link": "https://lichess.org/NnvhgA47/black#72"
+      },
+      "6yVCxxPP": {
+        "date": "2026-08-01",
+        "opponent": {
+          "username": "Siz91",
+          "title": ""
+        },
+        "link": "https://lichess.org/6yVCxxPP#83"
+      },
+      "TI8kxYzN": {
+        "date": "2026-08-01",
+        "opponent": {
+          "username": "insolent_puppy",
+          "title": ""
+        },
+        "link": "https://lichess.org/TI8kxYzN#61"
+      },
+      "aDeWqHZn": {
+        "date": "2026-07-28",
+        "opponent": {
+          "username": "chEss653447",
+          "title": ""
+        },
+        "link": "https://lichess.org/aDeWqHZn#85"
+      },
+      "aj9jzsBL": {
+        "date": "2026-07-22",
+        "opponent": {
+          "username": "franpugliese42",
+          "title": ""
+        },
+        "link": "https://lichess.org/aj9jzsBL/black#66"
+      },
+      "iD9FPKrP": {
+        "date": "2026-05-04",
+        "opponent": {
+          "username": "rimba1",
+          "title": ""
+        },
+        "link": "https://lichess.org/iD9FPKrP#41"
+      },
+      "lC4pzOZe": {
+        "date": "2026-04-08",
+        "opponent": {
+          "username": "Mm2xcfsztRf",
+          "title": ""
+        },
+        "link": "https://lichess.org/lC4pzOZe/black#72"
+      },
+      "A36uMLoA": {
+        "date": "2026-01-17",
+        "opponent": {
+          "username": "captain-levi",
+          "title": "FM"
+        },
+        "link": "https://lichess.org/A36uMLoA#115"
+      },
+      "SMnfT8OQ": {
+        "date": "2025-09-28",
+        "opponent": {
+          "username": "Saurabh406",
+          "title": ""
+        },
+        "link": "https://lichess.org/SMnfT8OQ#105"
+      },
+      "Jll7uK48": {
+        "date": "2025-09-08",
+        "opponent": {
+          "username": "Vasil1399",
+          "title": ""
+        },
+        "link": "https://lichess.org/Jll7uK48#63"
+      },
+      "IaIKtsg4": {
+        "date": "2025-09-08",
+        "opponent": {
+          "username": "ArcTimes",
+          "title": ""
+        },
+        "link": "https://lichess.org/IaIKtsg4/black#60"
       }
     },
     "pawnCube": {
@@ -2565,6 +2661,14 @@
           "title": ""
         },
         "link": "https://lichess.org/U1Ybsgef#17"
+      },
+      "48cKH0Uk": {
+        "date": "2026-05-11",
+        "opponent": {
+          "username": "TemporalPaladin",
+          "title": ""
+        },
+        "link": "https://lichess.org/48cKH0Uk#35"
       }
     },
     "rosenTrap": {
@@ -3175,6 +3279,22 @@
           "title": ""
         },
         "link": "https://lichess.org/pYrg58lz/black#123"
+      },
+      "P0it4fHi": {
+        "date": "2026-04-08",
+        "opponent": {
+          "username": "inflado",
+          "title": ""
+        },
+        "link": "https://lichess.org/P0it4fHi/black#91"
+      },
+      "EulN6jIW": {
+        "date": "2026-01-17",
+        "opponent": {
+          "username": "KungFuMaster8",
+          "title": "CM"
+        },
+        "link": "https://lichess.org/EulN6jIW/black#137"
       }
     },
     "stalemateTricks": {
@@ -5401,6 +5521,38 @@
           "title": "IM"
         },
         "link": "https://lichess.org/lbmWeKpW#112"
+      },
+      "yWn6B6mn": {
+        "date": "2026-05-06",
+        "opponent": {
+          "username": "gladio371",
+          "title": ""
+        },
+        "link": "https://lichess.org/yWn6B6mn#110"
+      },
+      "P0it4fHi": {
+        "date": "2026-04-08",
+        "opponent": {
+          "username": "inflado",
+          "title": ""
+        },
+        "link": "https://lichess.org/P0it4fHi/black#91"
+      },
+      "EulN6jIW": {
+        "date": "2026-01-17",
+        "opponent": {
+          "username": "KungFuMaster8",
+          "title": "CM"
+        },
+        "link": "https://lichess.org/EulN6jIW/black#137"
+      },
+      "w6CUIMBf": {
+        "date": "2025-12-11",
+        "opponent": {
+          "username": "ngocanhtran",
+          "title": ""
+        },
+        "link": "https://lichess.org/w6CUIMBf/black#165"
       }
     },
     "ohNoMyQueen": {
@@ -6515,6 +6667,22 @@
           "title": ""
         },
         "link": "https://lichess.org/w71VoEgg/black#48"
+      },
+      "1beYkIJ8": {
+        "date": "2026-09-28",
+        "opponent": {
+          "username": "BronzeToy",
+          "title": ""
+        },
+        "link": "https://lichess.org/1beYkIJ8/black#32"
+      },
+      "fTc16cg4": {
+        "date": "2026-08-01",
+        "opponent": {
+          "username": "Lamine_Yamal10",
+          "title": ""
+        },
+        "link": "https://lichess.org/fTc16cg4#47"
       }
     },
     "clutchPawn": {
@@ -7323,6 +7491,14 @@
           "title": ""
         },
         "link": "https://lichess.org/7hGRAPsd/black#46"
+      },
+      "bAXT18wD": {
+        "date": "2025-09-08",
+        "opponent": {
+          "username": "LeonDaOne",
+          "title": ""
+        },
+        "link": "https://lichess.org/bAXT18wD#39"
       }
     },
     "pawnDiamond": {
@@ -8381,6 +8557,14 @@
           "title": "IM"
         },
         "link": "https://lichess.org/MSePNwE9/black#28"
+      },
+      "4UQC2DeN": {
+        "date": "2026-05-24",
+        "opponent": {
+          "username": "NecoSama",
+          "title": ""
+        },
+        "link": "https://lichess.org/4UQC2DeN/black#56"
       }
     },
     "winInsufficientMaterial": {
@@ -8927,6 +9111,14 @@
           "title": ""
         },
         "link": "https://lichess.org/KY6WKjc9/black#96"
+      },
+      "b4l9qJKa": {
+        "date": "2025-12-11",
+        "opponent": {
+          "username": "Frenki78",
+          "title": ""
+        },
+        "link": "https://lichess.org/b4l9qJKa#157"
       }
     },
     "doubleCheckCheckmate": {
@@ -9393,6 +9585,22 @@
           "title": ""
         },
         "link": "https://lichess.org/cUv6s2Er#31"
+      },
+      "4TRQYexH": {
+        "date": "2026-09-01",
+        "opponent": {
+          "username": "dj12",
+          "title": ""
+        },
+        "link": "https://lichess.org/4TRQYexH/black#40"
+      },
+      "0qrpa32Z": {
+        "date": "2026-08-01",
+        "opponent": {
+          "username": "LonePine",
+          "title": ""
+        },
+        "link": "https://lichess.org/0qrpa32Z/black#42"
       }
     },
     "connectDiagonally:5": {
@@ -10075,6 +10283,30 @@
           "title": ""
         },
         "link": "https://lichess.org/zIfPQNVp#57"
+      },
+      "KoDZQrJz": {
+        "date": "2026-11-01",
+        "opponent": {
+          "username": "AlwaysDevving",
+          "title": ""
+        },
+        "link": "https://lichess.org/KoDZQrJz/black#26"
+      },
+      "V7MA8Kzc": {
+        "date": "2026-04-29",
+        "opponent": {
+          "username": "qwertymalina",
+          "title": ""
+        },
+        "link": "https://lichess.org/V7MA8Kzc/black#48"
+      },
+      "0FFJKy0b": {
+        "date": "2026-01-20",
+        "opponent": {
+          "username": "sekulic8",
+          "title": ""
+        },
+        "link": "https://lichess.org/0FFJKy0b#55"
       }
     },
     "pawnStormOpening": {
@@ -10439,6 +10671,14 @@
           "title": ""
         },
         "link": "https://lichess.org/hSPGRVfn/black#56"
+      },
+      "cHpwOfek": {
+        "date": "2025-11-19",
+        "opponent": {
+          "username": "jake10jake",
+          "title": ""
+        },
+        "link": "https://lichess.org/cHpwOfek/black#46"
       }
     },
     "castleQueensideWithCheckmate": {
@@ -10545,6 +10785,14 @@
           "title": ""
         },
         "link": "https://lichess.org/hSPGRVfn/black#56"
+      },
+      "cHpwOfek": {
+        "date": "2025-11-19",
+        "opponent": {
+          "username": "jake10jake",
+          "title": ""
+        },
+        "link": "https://lichess.org/cHpwOfek/black#46"
       }
     },
     "promotePawnBeforeMoveNumber": {
@@ -11257,6 +11505,14 @@
           "title": ""
         },
         "link": "https://lichess.org/cbCyEDUf#81"
+      },
+      "V7MA8Kzc": {
+        "date": "2026-04-29",
+        "opponent": {
+          "username": "qwertymalina",
+          "title": ""
+        },
+        "link": "https://lichess.org/V7MA8Kzc/black#82"
       }
     },
     "pawnX": {
@@ -11657,6 +11913,14 @@
           "title": ""
         },
         "link": "https://lichess.org/474wyoNf#53"
+      },
+      "aj9jzsBL": {
+        "date": "2026-07-22",
+        "opponent": {
+          "username": "franpugliese42",
+          "title": ""
+        },
+        "link": "https://lichess.org/aj9jzsBL/black#66"
       }
     },
     "pawnCubeCenter": {
