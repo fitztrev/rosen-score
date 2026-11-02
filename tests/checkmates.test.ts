@@ -2,6 +2,7 @@ import { Game } from 'chess-fetcher'
 import { describe, expect, test } from 'vitest'
 import {
   twoBishopMate,
+  twoKnightMate,
   fourKnightMate,
   fourKnightCubeMate,
   sixKnightRectangleMate,
@@ -90,6 +91,54 @@ describe('not 2-bishop mate', () => {
 
   test('game did not end in checkmate', () => {
     expect(twoBishopMate({ result: { outcome: 'draw' } } as Game, '8/1P6/8/4b3/4b3/1k6/8/K7 w - - 0 1')).toStrictEqual([])
+  })
+})
+
+describe('2-knight mate', () => {
+  test.each([
+    ['white', { color: 'w' }, 'k7/2K5/1NN5/8/8/8/8/8 b - - 0 1'],
+    ['black', { color: 'b' }, '8/8/8/8/8/1nn5/2k5/K7 w - - 0 1'],
+
+    // opponent has other pieces
+    ['white', { color: 'w' }, 'k7/2K5/1NN5/7p/8/8/8/8 b - - 0 1'],
+    ['black', { color: 'b' }, '8/8/8/8/7P/1nn5/2k5/K7 w - - 0 1'],
+  ])('test FEN: %p %p', (winner, expected, fen) => {
+    expect(
+      twoKnightMate(
+        {
+          result: {
+            via: 'checkmate',
+            winner: winner,
+          },
+        } as Game,
+        fen
+      )
+    ).toStrictEqual([expected])
+  })
+})
+
+describe('not 2-knight mate', () => {
+  test.each([
+    ['white', 'k7/2K5/1NN5/8/8/8/6P1/8 b - - 0 1'], // has an extra pawn
+    ['black', '8/1p6/8/8/8/1nn5/2k5/K7 w - - 0 1'], // has an extra pawn
+    ['white', 'k7/2K5/1NN5/8/8/8/3N4/8 b - - 0 1'], // has a third knight
+    ['black', 'k7/2K5/1NN5/8/8/8/8/8 b - - 0 1'], // wrong side won
+  ])('test FEN: %p %p', (winner, fen) => {
+    expect(
+      twoKnightMate(
+        {
+          result: {
+            via: 'checkmate',
+            winner: winner,
+          },
+        } as Game,
+        fen
+      )
+    ).toStrictEqual([])
+  })
+
+  test('game did not end in checkmate', () => {
+    expect(twoKnightMate({ result: { outcome: 'draw' } } as Game, 'k7/2K5/1NN5/8/8/8/8/8 b - - 0 1')).toStrictEqual([])
   })
 })
 

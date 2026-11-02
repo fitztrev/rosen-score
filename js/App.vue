@@ -125,7 +125,7 @@
         </div>
       </form>
 
-      <!-- <RecentUpdates @form-fill="formFill" /> -->
+      <RecentUpdates @form-fill="formFill" />
     </div>
 
     <download-progress
@@ -512,6 +512,13 @@
           ></accomplishment-score>
           <accomplishment-score
             @register-new-trophy="onRegisterNewTrophy"
+            title="2-Knight Checkmate"
+            desc="Checkmate when you only have 2 knights"
+            youtubeLink="https://www.youtube.com/shorts/URBZzPgnH7k"
+            :trophies="playerTrophiesByType['twoKnightMate'] || {}"
+          ></accomplishment-score>
+          <accomplishment-score
+            @register-new-trophy="onRegisterNewTrophy"
             title="4-Knight Checkmate"
             :trophies="playerTrophiesByType['fourKnightMate'] || {}"
             gameLink="https://lichess.org/KFZm4x4A/black#180"
@@ -734,7 +741,15 @@ import {
   connectDiagonally,
 } from './goals/piece-structures'
 import { royalFamilyFork } from './goals/royal-family-fork'
-import { stalemateTricks, bishopAndKnightMate, twoBishopMate, fourKnightMate, fourKnightCubeMate, sixKnightRectangleMate } from './goals/game-checks'
+import {
+  stalemateTricks,
+  bishopAndKnightMate,
+  twoBishopMate,
+  twoKnightMate,
+  fourKnightMate,
+  fourKnightCubeMate,
+  sixKnightRectangleMate,
+} from './goals/game-checks'
 import { winInsufficientMaterial, clutchPawn, flagOpponentWhoHadMateInOne } from './goals/dirty-wins'
 import { noCapturesBeforeMoveNumber } from './goals/first-capture'
 import {
@@ -1199,6 +1214,7 @@ export default {
       this.checkForTrophy(game, 'stalemateTricks', stalemateTricks(game, fen), game.moves.length)
       this.checkForTrophy(game, 'bishopAndKnightMate', bishopAndKnightMate(game, fen), game.moves.length)
       this.checkForTrophy(game, 'twoBishopMate', twoBishopMate(game, fen), game.moves.length)
+      this.checkForTrophy(game, 'twoKnightMate', twoKnightMate(game, fen), game.moves.length)
       this.checkForTrophy(game, 'fourKnightMate', fourKnightMate(game, fen), game.moves.length)
       this.checkForTrophy(game, 'fourKnightCubeMate', fourKnightCubeMate(game, fen), game.moves.length)
       this.checkForTrophy(game, 'sixKnightRectangleMate', sixKnightRectangleMate(game, fen), game.moves.length)

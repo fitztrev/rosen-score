@@ -110,6 +110,10 @@ export function twoBishopMate(game: Game, fen: string): TrophyCheckResult {
   return specificPieceComboMate(game, fen, 'BB')
 }
 
+export function twoKnightMate(game: Game, fen: string): TrophyCheckResult {
+  return specificPieceComboMate(game, fen, 'NN')
+}
+
 export function fourKnightMate(game: Game, fen: string): TrophyCheckResult {
   return specificPieceComboMate(game, fen, 'NNNN')
 }
